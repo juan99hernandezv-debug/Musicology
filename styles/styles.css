@@ -1,22 +1,51 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap');
 
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-header{
+body {
+    font-family: "Montserrat", sans-serif;
+    color: white;
+}
+
+header {
     background-color: #303030;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
     padding: 10px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
-.lupa {
-    width: 25px;
+header img{
+    height: 30px;
 }
-.logotipo{
-    width: 100px;
+.hero{
+    background-image: url(../assets/images/persona.jpeg);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+.hero-content{
+    max-width: 400px;
+}
+.hero-h1{
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+.hero p{
+    font-size: 11px;
+    margin-bottom: 12px;
+}
+.hero button{
+    background-color: #ff6000;
+    color: white;
+    border: none;
+    padding: 7px 20px;
+    font-family: "Oswald",  sans-serif;
 }
